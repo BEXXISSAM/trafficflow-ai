@@ -1,0 +1,13 @@
+{
+  "mode": "casaflow",
+  "seed": 42,
+  "scale": 1.0,
+  "linear_person_delay_hrs": 28.045,
+  "quad_person_delay_score": 253.56,
+  "co2_kg": 628.87,
+  "avg_wait_sec": {
+    "passenger": 46.42,
+    "bus": 37.98,
+    "tram": 21.46
+  }
+}

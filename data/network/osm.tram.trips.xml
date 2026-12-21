@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-14 09:30:49.793917 by Eclipse SUMO osmWebWizard.py v1.28.0
+<configuration>
+    <net-file value="/home/issam/2026-12-14-09-29-54/osm.net.xml.gz"/>
+    <output-trip-file value="/home/issam/2026-12-14-09-29-54/osm.tram.trips.xml"/>
+    <route-file value="/home/issam/2026-12-14-09-29-54/osm.tram.rou.xml"/>
+    <prefix value="tram"/>
+    <trip-attributes value="departLane=&quot;best&quot;"/>
+    <fringe-start-attributes value="departSpeed=&quot;max&quot;"/>
+    <vehicle-class value="tram"/>
+    <fringe-factor value="20"/>
+    <edge-permission value="tram"/>
+    <via-edge-types value="highway.motorway,highway.motorway_link,highway.trunk_link,highway.primary_link,highway.secondary_link,highway.tertiary_link"/>
+    <seed value="44"/>
+    <min-distance value="1200.0"/>
+    <min-distance.fringe value="10.0"/>
+    <remove-loops value="True"/>
+    <insertion-density value="2.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="tram_tram" vClass="tram"/>
+    <trip id="tram0" depart="0.00" from="1106578282#0" to="808854848#5" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram1" depart="135.16" from="322858905#0" to="808854849#7" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram2" depart="270.32" from="322858905#0" to="322858905#18" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram3" depart="405.48" from="700875020#0" to="700875020#24" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram4" depart="540.63" from="322858905#0" to="700875020#18" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram5" depart="675.79" from="1106620644#0" to="322858905#23" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram6" depart="810.95" from="700875020#0" to="700875020#5" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram7" depart="946.11" from="1106578282#0" to="808854848#5" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram8" depart="1081.27" from="322858905#0" to="700875020#19" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram9" depart="1216.43" from="1106620644#0" to="700875020#24" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram10" depart="1351.58" from="700875020#0" to="700875020#24" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram11" depart="1486.74" from="322858905#0" to="1349098229#2" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram12" depart="1621.90" from="700875020#0" to="808854848#5" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram13" depart="1757.06" from="322858905#0" to="700875020#19" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram14" depart="1892.22" from="1106578282#0" to="1349098229#2" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram15" depart="2027.38" from="700875020#9" to="700875020#24" departLane="best" type="tram_tram"/>
+    <trip id="tram16" depart="2162.53" from="322858905#0" to="808854849#7" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram17" depart="2297.69" from="322858905#0" to="1106620644#7" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram18" depart="2432.85" from="1106620644#0" to="808854849#7" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram19" depart="2568.01" from="322858905#0" to="700875020#16" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram20" depart="2703.17" from="322858905#13" to="322858905#23" departLane="best" type="tram_tram"/>
+    <trip id="tram21" depart="2838.33" from="700875020#3" to="700875020#24" departLane="best" type="tram_tram"/>
+    <trip id="tram22" depart="2973.48" from="322858905#0" to="808854849#1" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram23" depart="3108.64" from="322858905#0" to="1349098229#2" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram24" depart="3243.80" from="1106620644#0" to="322858905#23" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram25" depart="3378.96" from="700875020#0" to="700875020#6" departLane="best" type="tram_tram" departSpeed="max"/>
+    <trip id="tram26" depart="3514.12" from="1106620644#0" to="322858905#23" departLane="best" type="tram_tram" departSpeed="max"/>
+</routes>

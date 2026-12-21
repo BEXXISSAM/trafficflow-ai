@@ -1,0 +1,13 @@
+{
+  "mode": "reactive",
+  "seed": 42,
+  "scale": 1.0,
+  "linear_person_delay_hrs": 22.907,
+  "quad_person_delay_score": 917.861,
+  "co2_kg": 625.61,
+  "avg_wait_sec": {
+    "passenger": 78.08,
+    "bus": 83.0,
+    "tram": 22.51
+  }
+}

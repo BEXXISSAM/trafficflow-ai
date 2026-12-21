@@ -1,0 +1,33 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+
+
+
+;
+*.log
+tripinfo.xml
+summary.xml
+emissions.xml
+
+# Fichiers bruts OSM trop lourds
+data/raw/*.osm.xml
+data/raw/*.osm.xml.gz
+
+# Fichiers auxiliaires LaTeX
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+
+# Technical report & LaTeX artifacts
+paper/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
