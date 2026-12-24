@@ -1,0 +1,5 @@
+*.xml linguist-generated=true
+*.xml.gz linguist-generated=true
+*.json linguist-generated=true
+*.csv linguist-generated=true
+*.sumocfg linguist-generated=true
