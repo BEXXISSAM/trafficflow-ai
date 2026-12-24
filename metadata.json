@@ -1,4 +1,0 @@
-{
-  "name": "TrafficFlow AI",
-  "description": "Multimodal traffic signal optimization simulator and benchmark dashboard using predictive passenger arrivals and Simulated Annealing over a Boston road and transit network."
-}
