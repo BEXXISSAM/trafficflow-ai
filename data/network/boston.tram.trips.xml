@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-24 18:20:32.668230 by Eclipse SUMO randomTrips.py v1.29.0
+<configuration>
+    <net-file value="osm.net.xml.gz"/>
+    <output-trip-file value="boston.tram.trips.xml"/>
+    <prefix value="tram"/>
+    <vehicle-class value="rail_urban"/>
+    <allow-fringe value="True"/>
+    <end value="1800.0"/>
+    <period value="90.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="tram_rail_urban" vClass="rail_urban"/>
+    <trip id="tram0" depart="0.00" from="832397805#0" to="832397802#0" type="tram_rail_urban"/>
+    <trip id="tram1" depart="90.00" from="196203216#12" to="196203216#12" type="tram_rail_urban"/>
+    <trip id="tram2" depart="180.00" from="196203216#9" to="196203213#3" type="tram_rail_urban"/>
+    <trip id="tram3" depart="270.00" from="832390265#1" to="534703890#4" type="tram_rail_urban"/>
+    <trip id="tram4" depart="360.00" from="196203216#12" to="196203213#4" type="tram_rail_urban"/>
+    <trip id="tram5" depart="450.00" from="9267605#1" to="641698446" type="tram_rail_urban"/>
+    <trip id="tram6" depart="540.00" from="641696142" to="196203216#5" type="tram_rail_urban"/>
+    <trip id="tram7" depart="630.00" from="196203216#9" to="196203216#9" type="tram_rail_urban"/>
+    <trip id="tram8" depart="720.00" from="196203216#8" to="196203216#15" type="tram_rail_urban"/>
+    <trip id="tram9" depart="810.00" from="534703890#5" to="534703890#13" type="tram_rail_urban"/>
+    <trip id="tram10" depart="900.00" from="534703891#1" to="534703890#7" type="tram_rail_urban"/>
+    <trip id="tram11" depart="990.00" from="641698443" to="832410941#1" type="tram_rail_urban"/>
+    <trip id="tram12" depart="1080.00" from="9267605#1" to="9267605#1" type="tram_rail_urban"/>
+    <trip id="tram13" depart="1170.00" from="832410940#1" to="832410940#1" type="tram_rail_urban"/>
+    <trip id="tram14" depart="1260.00" from="832397805#6" to="832397802#0" type="tram_rail_urban"/>
+    <trip id="tram15" depart="1350.00" from="642295534#1" to="236584739#1" type="tram_rail_urban"/>
+    <trip id="tram16" depart="1440.00" from="642295534#1" to="236584739#1" type="tram_rail_urban"/>
+    <trip id="tram17" depart="1530.00" from="196203216#3" to="196203216#14" type="tram_rail_urban"/>
+    <trip id="tram18" depart="1620.00" from="534703891#1" to="534703890#1" type="tram_rail_urban"/>
+    <trip id="tram19" depart="1710.00" from="832390265#0" to="534703890#5" type="tram_rail_urban"/>
+</routes>

@@ -8,8 +8,8 @@ FIG_DIR = EXP_DIR / "figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 SEEDS = [42, 100, 2026]
-MODES = ["baseline", "reactive", "casaflow"]
-MODE_LABELS = ["Baseline\n(Fixed-Time)", "Reactive TSP\n(Greedy)", "CasaFlow AI\n(Predictive SA)"]
+MODES = ["baseline", "reactive", "trafficflow"]
+MODE_LABELS = ["Baseline\n(Fixed-Time)", "Reactive TSP\n(Greedy)", "trafficflow AI\n(Predictive SA)"]
 COLORS = ["#6c757d", "#e07a5f", "#2a9d8f"]
 
 plt.rcParams.update({
@@ -32,7 +32,7 @@ def load_all_seeds():
 
 
 def plot_modal_wait(data):
-    modes_veh = [("tram", "Casatramway\n(260 pax)"), ("bus", "Casabus / Bus\n(55 pax)"), ("passenger", "Private Car\n(1.4 pax)")]
+    modes_veh = [("tram", "tramway\n(260 pax)"), ("bus", "Urban bus / Bus\n(55 pax)"), ("passenger", "Private Car\n(1.4 pax)")]
     x = np.arange(len(modes_veh))
     width = 0.25
 
@@ -143,8 +143,8 @@ def plot_v1_vs_v2_ablation():
     width = 0.34
 
     fig, ax = plt.subplots(figsize=(8.5, 4.5))
-    b1 = ax.bar(x - width / 2, v1_vals, width, label="CasaFlow v1 (L2 Loss, No Switch Penalty)", color="#f4a261", edgecolor="black", linewidth=0.7)
-    b2 = ax.bar(x + width / 2, v2_vals, width, label="CasaFlow v2 (L1 Noise Filter + Switch Penalty)", color="#2a9d8f", edgecolor="black", linewidth=0.7)
+    b1 = ax.bar(x - width / 2, v1_vals, width, label="trafficflow v1 (L2 Loss, No Switch Penalty)", color="#f4a261", edgecolor="black", linewidth=0.7)
+    b2 = ax.bar(x + width / 2, v2_vals, width, label="trafficflow v2 (L1 Noise Filter + Switch Penalty)", color="#2a9d8f", edgecolor="black", linewidth=0.7)
 
     for bars in (b1, b2):
         for bar in bars:

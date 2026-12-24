@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-24 18:19:36.298564 by Eclipse SUMO randomTrips.py v1.29.0
+<configuration>
+    <net-file value="osm.net.xml.gz"/>
+    <output-trip-file value="boston.bus.trips.xml"/>
+    <prefix value="bus"/>
+    <vehicle-class value="bus"/>
+    <end value="1800.0"/>
+    <period value="45.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="bus_bus" vClass="bus"/>
+    <trip id="bus0" depart="0.00" from="-8814677#2" to="-8646498#0" type="bus_bus"/>
+    <trip id="bus1" depart="45.00" from="8614808#1" to="542859565#3" type="bus_bus"/>
+    <trip id="bus2" depart="90.00" from="8814266#2" to="-327660233#2" type="bus_bus"/>
+    <trip id="bus3" depart="135.00" from="1430385164#0" to="-1426284774#2" type="bus_bus"/>
+    <trip id="bus4" depart="180.00" from="-8641036#5" to="1593312464#1" type="bus_bus"/>
+    <trip id="bus5" depart="225.00" from="-1426284774#0" to="-8615730#2" type="bus_bus"/>
+    <trip id="bus6" depart="270.00" from="518381821" to="240750655#1" type="bus_bus"/>
+    <trip id="bus7" depart="315.00" from="8639418#3" to="-1088886554#4" type="bus_bus"/>
+    <trip id="bus8" depart="360.00" from="1332706321#0" to="-815133959#2" type="bus_bus"/>
+    <trip id="bus9" depart="405.00" from="8814883#1" to="1183321600#0" type="bus_bus"/>
+    <trip id="bus10" depart="450.00" from="-327668868#2" to="-337846436#2" type="bus_bus"/>
+    <trip id="bus11" depart="495.00" from="8649816#0" to="426459760#2" type="bus_bus"/>
+    <trip id="bus12" depart="540.00" from="240746635" to="8815036#1" type="bus_bus"/>
+    <trip id="bus13" depart="585.00" from="1388687883" to="262724641#0" type="bus_bus"/>
+    <trip id="bus14" depart="630.00" from="8646700#1" to="429053400#0" type="bus_bus"/>
+    <trip id="bus15" depart="675.00" from="8651524#2" to="327660233#1" type="bus_bus"/>
+    <trip id="bus16" depart="720.00" from="-8647919#0" to="-8814883#2" type="bus_bus"/>
+    <trip id="bus17" depart="765.00" from="-327270827#2" to="-8647919#2" type="bus_bus"/>
+    <trip id="bus18" depart="810.00" from="-429053400#1" to="-8814677#2" type="bus_bus"/>
+    <trip id="bus19" depart="855.00" from="48917521#4" to="1372198529" type="bus_bus"/>
+    <trip id="bus20" depart="900.00" from="1388687879#0" to="-8639418#3" type="bus_bus"/>
+    <trip id="bus21" depart="945.00" from="-8814555#6" to="8814763#1" type="bus_bus"/>
+    <trip id="bus22" depart="990.00" from="508530645#0" to="426494697#1" type="bus_bus"/>
+    <trip id="bus23" depart="1035.00" from="-8614808#6" to="822618780#2" type="bus_bus"/>
+    <trip id="bus24" depart="1080.00" from="-8614808#2" to="1388687879#2" type="bus_bus"/>
+    <trip id="bus25" depart="1125.00" from="927685720#3" to="48917521#4" type="bus_bus"/>
+    <trip id="bus26" depart="1170.00" from="326282988#1" to="591217334#3" type="bus_bus"/>
+    <trip id="bus27" depart="1215.00" from="8648369#1" to="8615691#3" type="bus_bus"/>
+    <trip id="bus28" depart="1260.00" from="-8647919#0" to="-1430385164#0" type="bus_bus"/>
+    <trip id="bus29" depart="1305.00" from="1088886554#5" to="-8814555#4" type="bus_bus"/>
+    <trip id="bus30" depart="1350.00" from="-8641036#0" to="8814827#1" type="bus_bus"/>
+    <trip id="bus31" depart="1395.00" from="519868604#4" to="1393131249" type="bus_bus"/>
+    <trip id="bus32" depart="1440.00" from="8814555#5" to="1482116238" type="bus_bus"/>
+    <trip id="bus33" depart="1485.00" from="-8814555#5" to="-8652105#6" type="bus_bus"/>
+    <trip id="bus34" depart="1530.00" from="326282988#3" to="-8814555#1" type="bus_bus"/>
+    <trip id="bus35" depart="1575.00" from="337846436#0" to="8814266#1" type="bus_bus"/>
+    <trip id="bus36" depart="1620.00" from="1394170882#3" to="-8641036#5" type="bus_bus"/>
+    <trip id="bus37" depart="1665.00" from="93120183#2" to="1593905032#0" type="bus_bus"/>
+    <trip id="bus38" depart="1710.00" from="-43100851#2" to="43100851#1" type="bus_bus"/>
+    <trip id="bus39" depart="1755.00" from="-1571743940#1" to="1388687880#0" type="bus_bus"/>
+</routes>

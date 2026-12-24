@@ -18,7 +18,7 @@ PASSENGER_WEIGHTS = {"passenger": 1.4, "bus": 55.0, "tram": 260.0}
 
 
 def run_simulation(
-    mode: str = "casaflow",
+    mode: str = "trafficflow",
     sumo_cfg: str = "data/network/osm.sumocfg",
     max_steps: int = 1800,
     decision_interval: int = 5,
@@ -47,8 +47,8 @@ def run_simulation(
         for lane in traci.trafficlight.getControlledLanes(tls_id)
     }
 
-    predictor = ArrivalPredictor() if mode == "casaflow" else None
-    solver = SimulatedAnnealingController(seed=seed) if mode == "casaflow" else None
+    predictor = ArrivalPredictor() if mode == "trafficflow" else None
+    solver = SimulatedAnnealingController(seed=seed) if mode == "trafficflow" else None
 
     linear_person_delay = 0.0
     quad_person_delay = 0.0
@@ -93,7 +93,7 @@ def run_simulation(
                 pax += PASSENGER_WEIGHTS.get(vc, 1.0)
                 if vc == "bus":
                     bus_cnt += 1
-                elif vc == "tram":
+                elif vc in ("tram", "rail_urban"):
                     tram_cnt += 1
                 max_wait = max(max_wait, traci.vehicle.getWaitingTime(vid))
 
@@ -116,7 +116,7 @@ def run_simulation(
                 "transit_present": (bus_cnt + tram_cnt) > 0,
             }
 
-        if mode == "casaflow" and predictor is not None:
+        if mode == "trafficflow" and predictor is not None:
             preds = predictor.update_and_predict(det_states)
             for det_id, pred_pax in preds.items():
                 lane_id = det_to_lane[det_id]
@@ -180,8 +180,8 @@ def run_simulation(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Run CasaFlow AI Traffic Simulation")
-    parser.add_argument("--mode", choices=["baseline", "reactive", "casaflow"], default="casaflow")
+    parser = argparse.ArgumentParser(description="Run trafficflow AI Traffic Simulation")
+    parser.add_argument("--mode", choices=["baseline", "reactive", "trafficflow"], default="trafficflow")
     parser.add_argument("--steps", type=int, default=1800)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--scale", type=float, default=1.0)

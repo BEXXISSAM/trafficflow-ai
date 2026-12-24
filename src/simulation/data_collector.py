@@ -68,7 +68,7 @@ def collect_episode(
                 passengers += PASSENGER_WEIGHTS.get(vclass, 1.0)
                 if vclass == "bus":
                     bus_count += 1
-                elif vclass == "tram":
+                elif vclass in ("tram", "rail_urban"):
                     tram_count += 1
 
             records.append({

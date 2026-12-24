@@ -1,0 +1,13 @@
+{
+  "mode": "trafficflow",
+  "seed": 100,
+  "scale": 1.0,
+  "linear_person_delay_hrs": 29.911,
+  "quad_person_delay_score": 466.04,
+  "co2_kg": 626.89,
+  "avg_wait_sec": {
+    "passenger": 58.33,
+    "bus": 45.03,
+    "tram": 22.51
+  }
+}
