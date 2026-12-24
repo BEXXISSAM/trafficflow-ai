@@ -11,7 +11,7 @@ if tools_path not in sys.path:
 
 import traci
 
-PASSENGER_WEIGHTS = {"passenger": 1.4, "bus": 55.0, "tram": 260.0}
+PASSENGER_WEIGHTS = {"passenger": 1.4, "bus": 55.0, "tram": 260.0, "rail_urban": 260.0}
 
 
 def map_detectors_to_tls() -> dict:
@@ -64,11 +64,12 @@ def collect_episode(
             passengers = 0.0
 
             for vid in veh_ids:
-                vclass = traci.vehicle.getVehicleClass(vid)
+                raw_vclass = traci.vehicle.getVehicleClass(vid)
+                vclass = "tram" if raw_vclass == "rail_urban" else raw_vclass
                 passengers += PASSENGER_WEIGHTS.get(vclass, 1.0)
                 if vclass == "bus":
                     bus_count += 1
-                elif vclass in ("tram", "rail_urban"):
+                elif vclass == "tram":
                     tram_count += 1
 
             records.append({

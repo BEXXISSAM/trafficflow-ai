@@ -1,0 +1,218 @@
+{
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "records": [
+    {
+      "file": "results_baseline_seed100.json",
+      "mode": "baseline",
+      "seed": 100,
+      "scale": 1,
+      "linear_person_delay_hrs": 36.195,
+      "quad_person_delay_score": 78.304,
+      "co2_kg": 630.2,
+      "avg_wait_sec": {
+        "passenger": 11.38,
+        "bus": 11.01,
+        "tram": 23.71
+      }
+    },
+    {
+      "file": "results_baseline_seed2026.json",
+      "mode": "baseline",
+      "seed": 2026,
+      "scale": 1,
+      "linear_person_delay_hrs": 36.426,
+      "quad_person_delay_score": 70.495,
+      "co2_kg": 627.91,
+      "avg_wait_sec": {
+        "passenger": 11.28,
+        "bus": 10.32,
+        "tram": 22.74
+      }
+    },
+    {
+      "file": "results_baseline_seed42.json",
+      "mode": "baseline",
+      "seed": 42,
+      "scale": 1,
+      "linear_person_delay_hrs": 462.222,
+      "quad_person_delay_score": 27850.748,
+      "co2_kg": 1509.75,
+      "avg_wait_sec": {
+        "passenger": 101.06,
+        "bus": 98.59,
+        "tram": 0
+      }
+    },
+    {
+      "file": "results_casaflow_seed100.json",
+      "mode": "casaflow",
+      "seed": 100,
+      "scale": 1,
+      "linear_person_delay_hrs": 29.911,
+      "quad_person_delay_score": 466.04,
+      "co2_kg": 626.89,
+      "avg_wait_sec": {
+        "passenger": 58.33,
+        "bus": 45.03,
+        "tram": 22.51
+      }
+    },
+    {
+      "file": "results_casaflow_seed2026.json",
+      "mode": "casaflow",
+      "seed": 2026,
+      "scale": 1,
+      "linear_person_delay_hrs": 85.19,
+      "quad_person_delay_score": 3710.497,
+      "co2_kg": 640.45,
+      "avg_wait_sec": {
+        "passenger": 57.76,
+        "bus": 82.89,
+        "tram": 78.95
+      }
+    },
+    {
+      "file": "results_casaflow_seed42.json",
+      "mode": "casaflow",
+      "seed": 42,
+      "scale": 1,
+      "linear_person_delay_hrs": 28.045,
+      "quad_person_delay_score": 253.56,
+      "co2_kg": 628.87,
+      "avg_wait_sec": {
+        "passenger": 46.42,
+        "bus": 37.98,
+        "tram": 21.46
+      }
+    },
+    {
+      "file": "results_reactive_seed100.json",
+      "mode": "reactive",
+      "seed": 100,
+      "scale": 1,
+      "linear_person_delay_hrs": 23.029,
+      "quad_person_delay_score": 916.358,
+      "co2_kg": 623.27,
+      "avg_wait_sec": {
+        "passenger": 76.05,
+        "bus": 82.73,
+        "tram": 23
+      }
+    },
+    {
+      "file": "results_reactive_seed2026.json",
+      "mode": "reactive",
+      "seed": 2026,
+      "scale": 1,
+      "linear_person_delay_hrs": 186.795,
+      "quad_person_delay_score": 11685.357,
+      "co2_kg": 655.81,
+      "avg_wait_sec": {
+        "passenger": 90.7,
+        "bus": 107.71,
+        "tram": 96.54
+      }
+    },
+    {
+      "file": "results_reactive_seed42.json",
+      "mode": "reactive",
+      "seed": 42,
+      "scale": 1,
+      "linear_person_delay_hrs": 22.907,
+      "quad_person_delay_score": 917.861,
+      "co2_kg": 625.61,
+      "avg_wait_sec": {
+        "passenger": 78.08,
+        "bus": 83,
+        "tram": 22.51
+      }
+    },
+    {
+      "file": "results_trafficflow_seed100.json",
+      "mode": "trafficflow",
+      "seed": 100,
+      "scale": 1,
+      "linear_person_delay_hrs": 29.911,
+      "quad_person_delay_score": 466.04,
+      "co2_kg": 626.89,
+      "avg_wait_sec": {
+        "passenger": 58.33,
+        "bus": 45.03,
+        "tram": 22.51
+      }
+    },
+    {
+      "file": "results_trafficflow_seed2026.json",
+      "mode": "trafficflow",
+      "seed": 2026,
+      "scale": 1,
+      "linear_person_delay_hrs": 85.19,
+      "quad_person_delay_score": 3710.497,
+      "co2_kg": 640.45,
+      "avg_wait_sec": {
+        "passenger": 57.76,
+        "bus": 82.89,
+        "tram": 78.95
+      }
+    },
+    {
+      "file": "results_trafficflow_seed42.json",
+      "mode": "trafficflow",
+      "seed": 42,
+      "scale": 1,
+      "linear_person_delay_hrs": 462.222,
+      "quad_person_delay_score": 27850.748,
+      "co2_kg": 1509.75,
+      "avg_wait_sec": {
+        "passenger": 101.06,
+        "bus": 98.59,
+        "tram": 0
+      }
+    }
+  ],
+  "ablationV1VsV2": {
+    "seed": 42,
+    "categories": [
+      {
+        "metric": "Tramway Wait (s)",
+        "v1": 21.71,
+        "v2": 21.46
+      },
+      {
+        "metric": "Bus Wait (s)",
+        "v1": 113.92,
+        "v2": 37.98
+      },
+      {
+        "metric": "Car Wait (s)",
+        "v1": 101.73,
+        "v2": 46.42
+      },
+      {
+        "metric": "Person-Delay (hrs)",
+        "v1": 124.02,
+        "v2": 28.05
+      }
+    ]
+  },
+  "hyperparams": {
+    "decisionIntervalSec": 5,
+    "predictionHorizonSec": 15,
+    "objectiveHorizonSec": 20,
+    "minGreenSec": 7,
+    "maxGreenSec": 60,
+    "yellowDurationSec": 3,
+    "dischargeRatePaxPerSec": 1.8,
+    "starvationThresholdSec": 45,
+    "lambdaStarve": 15,
+    "switchPenalty": 1800,
+    "noiseThresholdPax": 2,
+    "saIterations": 40,
+    "saInitialTemp": 500,
+    "saCoolingRate": 0.9
+  }
+}

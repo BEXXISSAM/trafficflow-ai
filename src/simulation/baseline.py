@@ -6,6 +6,7 @@ PASSENGER_WEIGHTS = {
     "passenger": 1.4,
     "bus": 55.0,
     "tram": 260.0,
+    "rail_urban": 260.0,
 }
 
 def run_baseline(max_steps: int = 1800, gui: bool = False) -> dict:
@@ -24,7 +25,8 @@ def run_baseline(max_steps: int = 1800, gui: bool = False) -> dict:
     for _ in range(max_steps):
         traci.simulationStep()
         for veh_id in traci.vehicle.getIDList():
-            vclass = traci.vehicle.getVehicleClass(veh_id)
+            raw_vclass = traci.vehicle.getVehicleClass(veh_id)
+            vclass = "tram" if raw_vclass == "rail_urban" else raw_vclass
             if vclass in mode_counts:
                 mode_counts[vclass].add(veh_id)
 

@@ -29,7 +29,7 @@ class SimulatedAnnealingController:
 
         best_phase = current_phase
         best_cost = evaluate_candidate_phase(
-            best_phase, phase_green_lanes, lane_states
+            best_phase, phase_green_lanes, lane_states, current_phase=current_phase
         )
         curr_phase = best_phase
         curr_cost = best_cost
@@ -38,7 +38,7 @@ class SimulatedAnnealingController:
         for _ in range(self.n_iterations):
             candidate = self.rng.choice(green_phases)
             cand_cost = evaluate_candidate_phase(
-                candidate, phase_green_lanes, lane_states
+                candidate, phase_green_lanes, lane_states, current_phase=current_phase
             )
             delta = cand_cost - curr_cost
 

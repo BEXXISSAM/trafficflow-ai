@@ -7,7 +7,7 @@ MAIN_PY = PROJECT_ROOT / "main.py"
 EXP_DIR = PROJECT_ROOT / "experiments"
 
 SEEDS = [42, 100, 2026]
-MODES = ["baseline", "reactive", "casaflow"]
+MODES = ["baseline", "reactive", "trafficflow"]
 
 
 def main() -> None:

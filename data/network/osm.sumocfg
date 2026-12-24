@@ -3,6 +3,7 @@
     <input>
         <net-file value="osm.net.xml.gz"/>
         <route-files value="boston.rou.xml,boston.bus.trips.xml,boston.tram.trips.xml"/>
+        <additional-files value="detectors.add.xml"/>
     </input>
     <time>
         <begin value="0"/>

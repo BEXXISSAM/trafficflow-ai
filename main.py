@@ -14,7 +14,11 @@ from src.ml.predictor import ArrivalPredictor
 from src.optimization.signal_manager import TrafficSignalAgent
 from src.optimization.solver import SimulatedAnnealingController
 
-PASSENGER_WEIGHTS = {"passenger": 1.4, "bus": 55.0, "tram": 260.0}
+PASSENGER_WEIGHTS = {"passenger": 1.4, "bus": 55.0, "tram": 260.0, "rail_urban": 260.0}
+
+
+def normalize_vclass(vclass: str) -> str:
+    return "tram" if vclass == "rail_urban" else vclass
 
 
 def run_simulation(
@@ -63,7 +67,7 @@ def run_simulation(
 
         # Collect global performance metrics
         for vid in traci.vehicle.getIDList():
-            vclass = traci.vehicle.getVehicleClass(vid)
+            vclass = normalize_vclass(traci.vehicle.getVehicleClass(vid))
             pax = PASSENGER_WEIGHTS.get(vclass, 1.0)
             wait = traci.vehicle.getWaitingTime(vid)
             if traci.vehicle.getSpeed(vid) < 0.1:
@@ -89,11 +93,11 @@ def run_simulation(
             tram_cnt = 0
             max_wait = 0.0
             for vid in vids:
-                vc = traci.vehicle.getVehicleClass(vid)
+                vc = normalize_vclass(traci.vehicle.getVehicleClass(vid))
                 pax += PASSENGER_WEIGHTS.get(vc, 1.0)
                 if vc == "bus":
                     bus_cnt += 1
-                elif vc in ("tram", "rail_urban"):
+                elif vc == "tram":
                     tram_cnt += 1
                 max_wait = max(max_wait, traci.vehicle.getWaitingTime(vid))
 
@@ -111,8 +115,8 @@ def run_simulation(
             }
             lane_states[lane_id] = {
                 "passengers": pax,
-                "predicted_passengers": pax,
-                "max_wait_sec": max_wait,
+                "pred_passengers": pax,
+                "wait_sec": max_wait,
                 "transit_present": (bus_cnt + tram_cnt) > 0,
             }
 
@@ -120,7 +124,7 @@ def run_simulation(
             preds = predictor.update_and_predict(det_states)
             for det_id, pred_pax in preds.items():
                 lane_id = det_to_lane[det_id]
-                lane_states[lane_id]["predicted_passengers"] = pred_pax
+                lane_states[lane_id]["pred_passengers"] = pred_pax
 
         # Apply control action per intersection
         for tls_id, agent in agents.items():
@@ -145,13 +149,15 @@ def run_simulation(
                         if l in local_lanes
                     ),
                 )
-            else:
+            elif mode == "trafficflow" and solver is not None:
                 best_ph = solver.select_phase(
                     agent.green_phases,
                     agent.current_green_idx,
                     agent.phase_green_lanes,
                     local_lanes,
                 )
+            else:
+                continue
 
             agent.set_target_phase(best_ph)
 

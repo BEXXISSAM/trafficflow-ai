@@ -4,7 +4,7 @@ import numpy as np
 
 EXP_DIR = Path(__file__).resolve().parent
 SEEDS = [42, 100, 2026]
-MODES = ["baseline", "reactive", "casaflow"]
+MODES = ["baseline", "reactive", "trafficflow"]
 
 
 def load_metrics(mode: str, seed: int) -> dict:
@@ -43,13 +43,13 @@ def main() -> None:
     ]
 
     print("### Multi-Seed Benchmark (Seeds 42, 100, 2026 — Mean ± Std)\n")
-    print("| Metric | Baseline (Fixed) | Reactive TSP | CasaFlow AI (v2) | Gain vs. Baseline |")
+    print("| Metric | Baseline (Fixed) | Reactive TSP | TrafficFlow AI (v2) | Gain vs. Baseline |")
     print("| :--- | :---: | :---: | :---: | :---: |")
 
     for key, label in labels:
         b_m, b_s = stats["baseline"][key]
         r_m, r_s = stats["reactive"][key]
-        c_m, c_s = stats["casaflow"][key]
+        c_m, c_s = stats["trafficflow"][key]
         gain = ((c_m - b_m) / b_m) * 100.0 if b_m != 0 else 0.0
         print(
             f"| {label} | {b_m:.2f} ± {b_s:.2f} | {r_m:.2f} ± {r_s:.2f} | "
