@@ -31,3 +31,5 @@ paper/
 *.log
 *.out
 *.pdf
+experiments/.tmp_cfg/
+experiments/.tmp_net/

@@ -1,0 +1,808 @@
+{
+  "seed": 42,
+  "ranked_bottlenecks": [
+    {
+      "tls_id": "joinedS_12357273423_7749824660_cluster_12854245735_7749824686_cluster_12854418282_13395998592_13395998594_2065550038_#10more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 34.77,
+      "quadratic_penalty_score": 27566398.4,
+      "transit_delay_share_pct": 63.4,
+      "spillback_events": 128,
+      "max_halting_vehicles": 17,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-327284816",
+          "person_hours": 10.17
+        },
+        {
+          "edge_id": "534703891#1",
+          "person_hours": 10.11
+        },
+        {
+          "edge_id": "1088886562",
+          "person_hours": 8.73
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_11607015255_13913581658_61344074_7603989974_#1more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 15.73,
+      "quadratic_penalty_score": 17829271.2,
+      "transit_delay_share_pct": 79.6,
+      "spillback_events": 0,
+      "max_halting_vehicles": 7,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-8647919#0",
+          "person_hours": 9.16
+        },
+        {
+          "edge_id": "1306275923#0",
+          "person_hours": 4.99
+        },
+        {
+          "edge_id": "1349583346#0",
+          "person_hours": 1.12
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_11746073994_14488832579_14491210636_14491210643_#7more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 14.94,
+      "quadratic_penalty_score": 11901351.1,
+      "transit_delay_share_pct": 71.6,
+      "spillback_events": 0,
+      "max_halting_vehicles": 14,
+      "worst_approach_edges": [
+        {
+          "edge_id": "485277827#2",
+          "person_hours": 9.38
+        },
+        {
+          "edge_id": "1593905032#0",
+          "person_hours": 3.21
+        },
+        {
+          "edge_id": "832397805#6",
+          "person_hours": 1.44
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_1079453038_13109057864_13109057871_13109057878_#2more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 12.97,
+      "quadratic_penalty_score": 11750042.5,
+      "transit_delay_share_pct": 8.2,
+      "spillback_events": 0,
+      "max_halting_vehicles": 10,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-48917526#2",
+          "person_hours": 5.18
+        },
+        {
+          "edge_id": "48917525",
+          "person_hours": 3.31
+        },
+        {
+          "edge_id": "-48917521#2",
+          "person_hours": 3.21
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_12641487811_14021285949_1772701031_61353737_#2more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 8.76,
+      "quadratic_penalty_score": 10726594.7,
+      "transit_delay_share_pct": 20.9,
+      "spillback_events": 0,
+      "max_halting_vehicles": 12,
+      "worst_approach_edges": [
+        {
+          "edge_id": "815133957#2",
+          "person_hours": 3.81
+        },
+        {
+          "edge_id": "-43100847#2",
+          "person_hours": 2.96
+        },
+        {
+          "edge_id": "1364675670#0",
+          "person_hours": 1.95
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "GS_cluster_11748972176_11748972205_14019014546_14019014547_#2more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 8.28,
+      "quadratic_penalty_score": 10484889.6,
+      "transit_delay_share_pct": 64.6,
+      "spillback_events": 0,
+      "max_halting_vehicles": 7,
+      "worst_approach_edges": [
+        {
+          "edge_id": "426637445#0",
+          "person_hours": 6.41
+        },
+        {
+          "edge_id": "8616059#1",
+          "person_hours": 1.2
+        },
+        {
+          "edge_id": "1009758770#0",
+          "person_hours": 0.67
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "joinedS_cluster_11748727339_11748751321_11945547125_14019014589_#6more_cluster_12943857502_14019014567_14202372816_61321771_#1more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 6.04,
+      "quadratic_penalty_score": 2595283.0,
+      "transit_delay_share_pct": 39.2,
+      "spillback_events": 27,
+      "max_halting_vehicles": 13,
+      "worst_approach_edges": [
+        {
+          "edge_id": "8615130#0",
+          "person_hours": 4.29
+        },
+        {
+          "edge_id": "262605757",
+          "person_hours": 1.72
+        },
+        {
+          "edge_id": "591217333#0",
+          "person_hours": 0.03
+        }
+      ],
+      "recommended_intervention": "2-Lane Grade-Separated Overpass / Bypass Edge"
+    },
+    {
+      "tls_id": "cluster_4804188849_4804188851_61318066_7579230363",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 3.53,
+      "quadratic_penalty_score": 2084206.9,
+      "transit_delay_share_pct": 15.2,
+      "spillback_events": 0,
+      "max_halting_vehicles": 8,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-8614808#2",
+          "person_hours": 1.81
+        },
+        {
+          "edge_id": "-591217334#2",
+          "person_hours": 1.33
+        },
+        {
+          "edge_id": "8614910#0",
+          "person_hours": 0.38
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_63579084_7154337244_7795781195",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 3.07,
+      "quadratic_penalty_score": 1707309.4,
+      "transit_delay_share_pct": 29.8,
+      "spillback_events": 0,
+      "max_halting_vehicles": 16,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1088901292#1",
+          "person_hours": 2.56
+        },
+        {
+          "edge_id": "8814508#2",
+          "person_hours": 0.51
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_14319468398_61480626_7613965743_7613965744_#1more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 1.63,
+      "quadratic_penalty_score": 1538571.3,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 4,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1088886553#1",
+          "person_hours": 0.53
+        },
+        {
+          "edge_id": "-591284905#2",
+          "person_hours": 0.44
+        },
+        {
+          "edge_id": "-327668867#2",
+          "person_hours": 0.44
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_12341691733_12341691742_61342512_7604008405_#1more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 1.98,
+      "quadratic_penalty_score": 1237294.2,
+      "transit_delay_share_pct": 11.6,
+      "spillback_events": 0,
+      "max_halting_vehicles": 7,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-591284904#3",
+          "person_hours": 1.04
+        },
+        {
+          "edge_id": "533595683#7",
+          "person_hours": 0.66
+        },
+        {
+          "edge_id": "8652105#5",
+          "person_hours": 0.28
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036723",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 1.44,
+      "quadratic_penalty_score": 1230063.7,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 6,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1109781164#0",
+          "person_hours": 1.44
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "joinedS_11917146246_11917146250_11917146252_12861878339_#4more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 4.5,
+      "quadratic_penalty_score": 1011355.8,
+      "transit_delay_share_pct": 64.5,
+      "spillback_events": 5,
+      "max_halting_vehicles": 4,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1394170672#2",
+          "person_hours": 2.8
+        },
+        {
+          "edge_id": "1394170672#0",
+          "person_hours": 0.62
+        },
+        {
+          "edge_id": "1389673835",
+          "person_hours": 0.47
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_13592016715_13594431262_13594431263_13594431264_#8more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 4.1,
+      "quadratic_penalty_score": 846109.6,
+      "transit_delay_share_pct": 42.9,
+      "spillback_events": 2,
+      "max_halting_vehicles": 4,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1482403885#1",
+          "person_hours": 1.55
+        },
+        {
+          "edge_id": "1495983078#0",
+          "person_hours": 1.39
+        },
+        {
+          "edge_id": "1595502179#0",
+          "person_hours": 0.69
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036720",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.98,
+      "quadratic_penalty_score": 743285.1,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 3,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1388687879#0",
+          "person_hours": 0.98
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_2273088965_2273088968_2273088973_3828342762_#5more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 1.18,
+      "quadratic_penalty_score": 434293.6,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 7,
+      "max_halting_vehicles": 5,
+      "worst_approach_edges": [
+        {
+          "edge_id": "426494693#0",
+          "person_hours": 0.85
+        },
+        {
+          "edge_id": "521561075#2",
+          "person_hours": 0.33
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "joinedS_7749824699_cluster_12943524248_2273088975_3340051310_4978345080_#4more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 5.72,
+      "quadratic_penalty_score": 286295.2,
+      "transit_delay_share_pct": 69.3,
+      "spillback_events": 27,
+      "max_halting_vehicles": 5,
+      "worst_approach_edges": [
+        {
+          "edge_id": "8648572#2",
+          "person_hours": 2.15
+        },
+        {
+          "edge_id": "429053400#0",
+          "person_hours": 1.64
+        },
+        {
+          "edge_id": "534703891#4",
+          "person_hours": 1.44
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "joinedS_2273088929_cluster_2273088936_2273088940_5185047816_61342433_#6more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 3.97,
+      "quadratic_penalty_score": 230919.9,
+      "transit_delay_share_pct": 52.0,
+      "spillback_events": 2,
+      "max_halting_vehicles": 6,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1394171434",
+          "person_hours": 2.88
+        },
+        {
+          "edge_id": "1394170882#4",
+          "person_hours": 0.82
+        },
+        {
+          "edge_id": "8651597#2",
+          "person_hours": 0.27
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "joinedS_11887604547_cluster_11980003986_11980003987_2273088944_2273088947_#5more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 2.34,
+      "quadratic_penalty_score": 84092.5,
+      "transit_delay_share_pct": 32.7,
+      "spillback_events": 2,
+      "max_halting_vehicles": 10,
+      "worst_approach_edges": [
+        {
+          "edge_id": "196203206#1",
+          "person_hours": 1.15
+        },
+        {
+          "edge_id": "519868599#1",
+          "person_hours": 1.15
+        },
+        {
+          "edge_id": "8646700#2",
+          "person_hours": 0.04
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "joinedS_cluster_10217167876_12038976111_12133575224_4865683869_#2more_cluster_11970799626_13624512927_14021285980_cluster_12038976109_13742586114_14021285978_2484605895_#8more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.85,
+      "quadratic_penalty_score": 44618.6,
+      "transit_delay_share_pct": 18.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 5,
+      "worst_approach_edges": [
+        {
+          "edge_id": "8650742#0",
+          "person_hours": 0.36
+        },
+        {
+          "edge_id": "93120183#3",
+          "person_hours": 0.27
+        },
+        {
+          "edge_id": "1486230120#0",
+          "person_hours": 0.12
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "joinedS_14491210635_cluster_11746073983_14485473932_3327529314_3327529318_#3more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 1.63,
+      "quadratic_penalty_score": 24746.5,
+      "transit_delay_share_pct": 76.9,
+      "spillback_events": 5,
+      "max_halting_vehicles": 2,
+      "worst_approach_edges": [
+        {
+          "edge_id": "832397805#5",
+          "person_hours": 0.72
+        },
+        {
+          "edge_id": "8638017#0",
+          "person_hours": 0.59
+        },
+        {
+          "edge_id": "8814451#1",
+          "person_hours": 0.26
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "joinedS_13461044514_7623929986_cluster_1115927602_13461044518",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.64,
+      "quadratic_penalty_score": 24018.2,
+      "transit_delay_share_pct": 94.9,
+      "spillback_events": 2,
+      "max_halting_vehicles": 2,
+      "worst_approach_edges": [
+        {
+          "edge_id": "93120183#2",
+          "person_hours": 0.62
+        },
+        {
+          "edge_id": "93120183#0",
+          "person_hours": 0.02
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_13596405288_14491210641_7952692410_7952692415_#1more",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.93,
+      "quadratic_penalty_score": 20076.4,
+      "transit_delay_share_pct": 49.2,
+      "spillback_events": 0,
+      "max_halting_vehicles": 5,
+      "worst_approach_edges": [
+        {
+          "edge_id": "-240750653#5",
+          "person_hours": 0.79
+        },
+        {
+          "edge_id": "8814444#4",
+          "person_hours": 0.12
+        },
+        {
+          "edge_id": "240750653#0",
+          "person_hours": 0.01
+        }
+      ],
+      "recommended_intervention": "Dedicated Transit / Green Line Priority Lane (disallow passenger cars)"
+    },
+    {
+      "tls_id": "cluster_14319468399_5456460674_7604008390_7711828647",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.17,
+      "quadratic_penalty_score": 2142.7,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 4,
+      "worst_approach_edges": [
+        {
+          "edge_id": "1571743940#0",
+          "person_hours": 0.1
+        },
+        {
+          "edge_id": "-1088886553#3",
+          "person_hours": 0.06
+        },
+        {
+          "edge_id": "591284904#1",
+          "person_hours": 0.01
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "14398232939",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.01,
+      "quadratic_penalty_score": 2.7,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 1,
+      "worst_approach_edges": [
+        {
+          "edge_id": "8648572#0",
+          "person_hours": 0.01
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "7154337242",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.01,
+      "quadratic_penalty_score": 0.5,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 1,
+      "worst_approach_edges": [
+        {
+          "edge_id": "485277827#0",
+          "person_hours": 0.01
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "2273088953",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.2,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 1,
+      "worst_approach_edges": [
+        {
+          "edge_id": "196203206#0",
+          "person_hours": 0.0
+        }
+      ],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "7623711709",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "5599241961",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12357273430",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036721",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 135,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "2-Lane Grade-Separated Overpass / Bypass Edge"
+    },
+    {
+      "tls_id": "cluster_7749824693_7749824694",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 1,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036739",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_7749824701_7749824703",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 3,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_7749824687_7749824691",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 45,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "2-Lane Grade-Separated Overpass / Bypass Edge"
+    },
+    {
+      "tls_id": "cluster_5185047630_5185047812",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 2,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_2273088948_5185047810",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 5,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "7623711750",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "11980003996",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036738",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 0,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "cluster_11746073978_11746073979",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 5,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    },
+    {
+      "tls_id": "12305036722",
+      "lat": 0.0,
+      "lon": 0.0,
+      "residual_person_hours": 0.0,
+      "quadratic_penalty_score": 0.0,
+      "transit_delay_share_pct": 0.0,
+      "spillback_events": 8,
+      "max_halting_vehicles": 0,
+      "worst_approach_edges": [],
+      "recommended_intervention": "Extended Left-Turn / Queue Storage Pocket"
+    }
+  ]
+}
